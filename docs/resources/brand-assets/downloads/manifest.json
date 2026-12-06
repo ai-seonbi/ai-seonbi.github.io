@@ -1,0 +1,22 @@
+[
+  {
+    "file": "tapick-logo.svg",
+    "bytes": 493,
+    "sha256": "209744fde6acc081a6b196a80eb32125c17fcbfd19debae4f7bcf6aa00e95caa"
+  },
+  {
+    "file": "tapick-logo.png",
+    "bytes": 29261,
+    "sha256": "3fa347967fe5703f604d37f444aca942fc18f9d8ed005c1806bc69bcae886710"
+  },
+  {
+    "file": "tapick-mark.svg",
+    "bytes": 260,
+    "sha256": "066311b65481d987113187d6f41e91e08484fd5ddd55bbbfd190169f17fb5bd1"
+  },
+  {
+    "file": "tapick-avatar.png",
+    "bytes": 16051,
+    "sha256": "ad65314f35457fd89f5c092722a6f1d2399e82404cf26a5f8b5fd69695efce93"
+  }
+]

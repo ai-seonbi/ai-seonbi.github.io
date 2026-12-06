@@ -1,0 +1,23 @@
+{
+  "siteUrl": "https://tapick-mag.github.io",
+  "brand": {"name":"태픽", "handle":"tapick.mag", "ink":"#171717", "paper":"#F5F3EC", "accent":"#D9FF43"},
+  "resources": [
+    {
+      "id": "brand-assets",
+      "state": "published",
+      "kind": "brand",
+      "version": "1",
+      "updated": "2026-12-06",
+      "title": "태픽 브랜드 에셋",
+      "description": "태픽을 소개할 때 쓰는 공식 로고, 심볼, 프로필 이미지입니다.",
+      "files": [
+        {"name":"로고 · SVG", "path":"tapick-logo.svg", "source":"1-logo.svg"},
+        {"name":"로고 · PNG", "path":"tapick-logo.png", "source":"1-logo.png"},
+        {"name":"심볼 · SVG", "path":"tapick-mark.svg", "source":"1-mark.svg"},
+        {"name":"프로필 이미지 · PNG", "path":"tapick-avatar.png", "source":"1-avatar.png"}
+      ]
+    }
+  ],
+  "campaigns": [],
+  "challenges": []
+}
