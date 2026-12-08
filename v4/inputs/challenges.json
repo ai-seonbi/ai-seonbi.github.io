@@ -1,0 +1,18 @@
+{
+  "topics": [
+    {
+      "id": "vibe-coding",
+      "title": "작은 웹 화면 만들기",
+      "description": "작은 화면을 만들고 글과 동작을 직접 확인하는 챌린지입니다.",
+      "art": "vibe-coding.svg"
+    },
+    {
+      "id": "prompt-lab",
+      "title": "요청문을 함께 고쳐 보기",
+      "description": "같은 입력과 기준으로 요청문의 차이를 읽는 챌린지입니다.",
+      "art": "prompt-lab.svg"
+    }
+  ],
+  "cohorts": [],
+  "registration": "preparing"
+}

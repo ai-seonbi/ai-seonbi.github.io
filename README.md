@@ -1,16 +1,26 @@
 # tapick.mag / 태픽
 
-AI 뉴스·툴 매거진 태픽의 정적 사이트 소스입니다. 채택된 검정·웜화이트·라임 로고를 사용하며 무료 학습 자료와 바이브 코딩 챌린지는 준비 중으로 표시합니다.
+AI 소식과 직접 써 본 도구, 다시 쓰는 자료를 나누는 태픽의 정적 사이트 소스입니다. 공개 주소는 `https://tapick-mag.github.io/`이며 GitHub Pages가 main `/docs`를 배포합니다.
 
-`web/`의 콘텐츠·스타일·스크립트와 `brand/`의 채택 원본으로 `docs/`를 빌드합니다.
+## 빌드
+
+의존성은 Python 3 표준 라이브러리뿐입니다. 두 단계를 이 순서로 실행합니다.
 
 ```sh
-python3 scripts/build-site.py
+python3 scripts/build-site.py      # 첫 공개본: /answer/, 브랜드 자료, 수령·안내 페이지
+python3 v4/source/build_v4.py      # v4 디자인: 홈·글·분류·자료·챌린지 (docs/ 위에 덮어씀)
 python3 -m http.server 63122 --bind 127.0.0.1 --directory docs
 ```
 
-의존성은 Python 3 표준 라이브러리뿐입니다. 공개 출력은 `docs/`이며 GitHub Pages 배포 소스는 main `/docs`를 사용합니다. 배포 대상 주소는 `https://tapick-mag.github.io/`입니다. 계정 전환과 배포 설정 변경 전에는 기존 주소와 사이트가 유지됩니다.
+- `v4/inputs/content.json`: 글·분류·관련 자료. `state`는 `published` 또는 `draft`이며 draft는 출력하지 않습니다.
+- `v4/inputs/challenges.json`: 챌린지 주제. 접수 서버가 없으므로 `registration: "preparing"`만 허용하고 기수·일정·정원은 넣지 않습니다. 사이트에는 신청 제출 동작이 없습니다.
+- `v4/inputs/presentation.json`: 홈의 만드는 사람 소개.
+- v4 공용 파일은 `site.css`, `site.js`, `data.js`입니다. 첫 공개본의 `style.css`, `app.js`는 남아 있는 `privacy/`, `receive/`, `resources/brand-assets/`, `404.html`이 계속 사용합니다.
+- 로고·심볼·Pretendard는 `brand/`, `answer/assets/` 원본을 바이트 그대로 복사합니다.
+- v4 빌드는 첫 공개본의 `/challenges/guide/`를 v4 챌린지 주제로 대체해 지우고 `sitemap.xml`을 새로 씁니다. 생성 목록은 `v4/generated.json`입니다.
 
-자료별 `/resources/<id>/`, 자료 수령 `/receive/?resource=<id>&version=<version>`, 챌린지 목록 `/challenges/`와 기수별 상세 경로를 사용합니다. `web/content.json`에서 공개 상태와 실제 파일을 관리합니다. 공개 자료는 누구나 열 수 있으며 사이트에 DM 발송·팔로우 확인·이메일 수집·방문 추적 기능은 없습니다.
+## 경로
 
-기존 독립 서비스 `/answer/`는 원본 그대로 출력에 보존합니다. 별도 skills 저장소는 이 빌드에서 수정하지 않습니다. 글꼴은 기존 서비스의 Pretendard Variable과 해당 라이선스를 재사용합니다.
+`/`(=`/home/`), `/posts/`, `/posts/<slug>/`, `/category/<key>/`, `/resources/`, `/resources/<slug>/`, `/resources/brand-assets/`, `/challenges/`, `/challenges/topics/<id>/`, `/images/<name>/`, `/answer/`.
+
+기존 독립 서비스 `/answer/`와 브랜드 자료 다운로드 파일은 원본 그대로 보존합니다. 사이트에 회원가입·이메일 수집·방문 추적·신청 접수 기능은 없습니다.
